@@ -199,10 +199,9 @@ export default function Home() {
               className="bg-black/20 absolute h-full w-full top-0 left-0"
             ></motion.div>
             <motion.div
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ opacity: 0 }}
               animate={{
                 opacity: introComplete ? 1 : 0,
-                y: introComplete ? 0 : 16,
               }}
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-center w-full absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
@@ -220,10 +219,9 @@ export default function Home() {
 
           {/* Bio */}
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0 }}
             animate={{
               opacity: introComplete ? 1 : 0,
-              y: introComplete ? 0 : 16,
             }}
             transition={{ duration: 0.5, delay: 0.18 }}
             className="text-center flex justify-between bg-green w-full text-black leading-relaxed py-4 px-4"
@@ -270,10 +268,9 @@ export default function Home() {
 
           {/* Image link cards */}
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0 }}
             animate={{
               opacity: introComplete ? 1 : 0,
-              y: introComplete ? 0 : 16,
             }}
             transition={{ duration: 0.5, delay: 0.28 }}
             className="w-full flex flex-col gap-3 mt-4 px-4 divide-neutral-200"
@@ -301,10 +298,9 @@ export default function Home() {
             ))}
           </motion.div>
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0 }}
             animate={{
               opacity: introComplete ? 1 : 0,
-              y: introComplete ? 0 : 16,
             }}
             transition={{ duration: 0.5, delay: 0.28 }}
             className="w-full flex flex-col gap-3 my-4 px-4 divide-neutral-200"
